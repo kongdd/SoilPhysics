@@ -1,0 +1,5 @@
+{
+  "name": "SoilFlow: Richards Equation Solver",
+  "description": "A scientific visualization of soil water movement using the Richards Equation. Features a client-side physics engine for real-time visualization and a Gemini-powered tutor to explain the theoretical Julia backend implementation.",
+  "requestFramePermissions": []
+}
